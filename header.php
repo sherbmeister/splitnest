@@ -15,7 +15,7 @@ $u = current_user();
   <link rel="apple-touch-icon" href="<?= BASE_URL ?>/assets/icons/apple-touch-icon.png?v=2">
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="<?= BASE_URL ?>/assets/bills-mobile.css?v=4">
-<link rel="stylesheet" href="<?= BASE_URL ?>/assets/support.css?v=20261127-inline4"></head>
+<link rel="stylesheet" href="<?= BASE_URL ?>/assets/support.css?v=20261127-below5"></head>
 <body class="min-h-screen bg-slate-900 text-slate-100 bills-shell" <?= $u ? 'data-user-id="'.(int)$u['id'].'" data-notify-app="'.(!empty($u['notify_app']) ? '1' : '0').'"' : '' ?>>
 <header class="bg-slate-800 border-b border-slate-700">
   <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
