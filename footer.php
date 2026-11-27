@@ -9,8 +9,8 @@
     <a href="mailto:mariuserbanica@proton.me" class="hover:underline">mariuserbanica@proton.me</a>
     <span>·</span>
     <a href="https://mariusserbanica.co.uk/" target="_blank" rel="noopener" class="hover:underline">mariusserbanica.co.uk</a>
+  <span aria-hidden="true">·</span> <?= app_coffee_support_html('SplitNest') ?>
   </div>
-<?= app_coffee_support_html('SplitNest') ?>
 </footer>
 <script src="<?= BASE_URL ?>/assets/bills-mobile.js?v=5" defer></script>
 </body>
