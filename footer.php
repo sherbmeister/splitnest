@@ -1,6 +1,5 @@
 <?php require_once __DIR__ . '/support.php'; ?>
 </main>
-<?= app_coffee_support_html('SplitNest') ?>
 <footer class="splitnest-footer text-center text-sm text-slate-400 py-6 border-t border-slate-800">
   <div class="splitnest-footer-brand">
     <img src="<?= BASE_URL ?>/assets/icons/splitnest-icon-192.png?v=2" alt="" aria-hidden="true">
@@ -11,6 +10,7 @@
     <span>·</span>
     <a href="https://mariusserbanica.co.uk/" target="_blank" rel="noopener" class="hover:underline">mariusserbanica.co.uk</a>
   </div>
+<?= app_coffee_support_html('SplitNest') ?>
 </footer>
 <script src="<?= BASE_URL ?>/assets/bills-mobile.js?v=5" defer></script>
 </body>
